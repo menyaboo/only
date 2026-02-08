@@ -1,0 +1,133 @@
+.content {
+  height: 100%;
+  min-height: 1200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (max-width: $tablet) {
+    justify-content: flex-start;
+    gap: 56px;
+    min-height: 100svh;
+  }
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  justify-content: space-between;
+
+  @media (max-width: $tablet) {
+    flex-direction: column-reverse;
+    height: 100%;
+    min-height: 0;
+    flex: 1;
+  }
+}
+
+.title-wrap {
+  position: relative;
+  border: #5D5FEF;
+
+  .title {
+    text-wrap: balance;
+    font-weight: bold;
+    line-height: 120%;
+    font-size: 56px;
+
+    &::before {
+      content: "";
+      position: absolute;
+      height: 90%;
+      width: 5px;
+      top: 5px;
+      left: -81px;
+      background: linear-gradient($text-accent, $fuschia-100);
+    }
+
+    @media (max-width: $tablet) {
+      font-size: 20px;
+      &::before {
+        display: none;
+      }
+    }
+  }
+}
+
+.circle {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+
+  @media (max-width: $tablet) {
+    display: none;
+  }
+}
+
+.dateRange {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+
+  @media (max-width: $laptop-l) {
+    font-size: 160px;
+  }
+
+  @media (max-width: $laptop) {
+    margin: 0;
+    border: none;
+  }
+
+  @media (max-width: $tablet) {
+    display: none;
+  }
+}
+
+.dateRangeMobile {
+  display: none;
+  font-size: 56px;
+
+  @media (max-width: $tablet) {
+    display: flex;
+    gap: 0;
+    justify-content: space-between;
+  }
+}
+
+.pagination {
+  display: flex;
+
+  @media (max-width: $tablet) {
+    gap: 10px;
+    width: fit-content;
+
+    button {
+      font-size: 12px;
+      width: 25px;
+      height: 25px;
+    }
+  }
+}
+
+.postSlider {
+  @media (max-width: $tablet) {
+    padding-top: 20px;
+    border-top: 1px solid $border-color-secondary;
+  }
+}
+
+.dotPagination {
+  display: none;
+  position: absolute;
+  content: "";
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  @media (max-width: $tablet) {
+    display: flex;
+  }
+}

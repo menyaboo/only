@@ -1,0 +1,17 @@
+.post-slider {
+  position: relative;
+
+  .prev {
+    position: absolute;
+    top: 50%;
+    left: -60px;
+    transform: translateY(-100%);
+  }
+
+  .next {
+    position: absolute;
+    top: 50%;
+    right: -60px;
+    transform: translateY(-100%);
+  }
+}

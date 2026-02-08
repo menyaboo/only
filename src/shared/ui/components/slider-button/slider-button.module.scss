@@ -1,0 +1,13 @@
+.slider-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $white;
+  color: $text-accent;
+  cursor: pointer;
+
+  box-shadow: rgba($text-accent, .1) 0 0 15px;
+}

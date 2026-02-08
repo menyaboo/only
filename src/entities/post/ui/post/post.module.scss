@@ -1,0 +1,15 @@
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  .title {
+    color: $text-accent;
+    font-size: 25px;
+    font-family: 'Bebas Neue', sans-serif;
+  }
+
+  .description {
+    font-size: 20px;
+  }
+}

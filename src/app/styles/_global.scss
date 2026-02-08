@@ -1,0 +1,10 @@
+@use "variables" as *;
+@use "reset" as *;
+@use "fonts" as *;
+
+html, body {
+  font-family: $font-family-base;
+  background-color: $bg-color;
+  color: $text-color;
+  font-size: $font-size-base;
+}

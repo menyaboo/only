@@ -1,0 +1,28 @@
+$size-circle: 530px;
+
+.circle {
+  --rotate: calc(var(--currentPage, 0) * #{-$circle-rotate} - #{$circle-rotate});
+
+  width: $size-circle;
+  aspect-ratio: 1;
+  position: relative;
+  border: 1px rgba($border-color, 0.1) solid;
+  border-radius: 50%;
+
+  transform: translateX(-50%) translateY(-50%) rotate(var(--rotate));
+  transition: transform $circle-animation-duration $circle-transition-timing;
+  will-change: transform;
+}
+
+.item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 99;
+
+  offset-path: circle(50% at 50% 50%);
+  offset-distance: calc(var(--index) * 100% / var(--count));
+  offset-rotate: 0deg;
+
+  transform: rotate(calc(-1 * var(--rotate)));
+}
