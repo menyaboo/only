@@ -11,7 +11,7 @@ type PaginationProps = ComponentPropsWithRef<'div'> & {
 }
 
 const Pagination = ({
-  currentPage, pageSize, className, onPrevPage, onNextPage, ...props
+  currentPage, pageSize = 1, className, onPrevPage, onNextPage, ...props
 }: PaginationProps): ReactNode => {
   return (
     <div className={clsx(styles.pagination, className)} {...props}>

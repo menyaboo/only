@@ -4,9 +4,10 @@ import {DateRange, getDateRange, useGetSlides} from "@/entities/slide";
 import {Container} from "@/shared";
 import {PostSlider} from "@/entities/post";
 import * as styles from "./slider.module.scss";
+import Skeleton from "react-loading-skeleton";
 
 const Slider = () => {
-  const {data} = useGetSlides()
+  const {data, isLoading} = useGetSlides()
   const {
     getCurrentPageIndex,
     getCountPage,
@@ -34,7 +35,9 @@ const Slider = () => {
           <Pagination className={styles.pagination} onPrevPage={handlePrevPage} onNextPage={handleNextPage}
                       currentPage={getCurrentPageIndex()}
                       pageSize={getCountPage()}/>
-          <PostSlider className={styles.postSlider} posts={getCurrentPage()?.posts}/>
+          {isLoading
+            ? <Skeleton count={1} height={175} />
+            : <PostSlider className={styles.postSlider} posts={getCurrentPage()?.posts}/>}
         </div>
       </Container>
 

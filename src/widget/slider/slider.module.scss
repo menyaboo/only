@@ -104,6 +104,10 @@
     gap: 10px;
     width: fit-content;
 
+    > div {
+      gap: 10px;
+    }
+
     button {
       font-size: 12px;
       width: 25px;
